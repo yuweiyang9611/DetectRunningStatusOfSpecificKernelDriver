@@ -1,0 +1,11 @@
+﻿# Visual Studio / IDE
+.vs/
+.idea/
+
+# Build results
+Debug/
+Release/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
